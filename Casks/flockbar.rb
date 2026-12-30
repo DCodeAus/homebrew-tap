@@ -10,7 +10,7 @@ cask "flockbar" do
   desc "Menu bar monitor for AI coding agent sessions, CPU/GPU and local models"
   homepage "https://github.com/DCodeAus/flockbar"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Flockbar.app"
   # The command-line tool, which ships inside the app.

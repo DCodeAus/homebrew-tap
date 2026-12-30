@@ -2,8 +2,8 @@
 # Written by scripts/make-cask.sh in github.com/DCodeAus/flockbar for each
 # release; don't edit by hand.
 cask "flockbar" do
-  version "0.1.0"
-  sha256 "40779eb6816b1924deb32fdb518736066eba7039501ffc7444fa2ef29cd79d19"
+  version "0.1.1"
+  sha256 "29074cbd12cfb0f5616ae5f64f09c3fe6824f51119f4014fed90ae1d1888498e"
 
   url "https://github.com/DCodeAus/flockbar/releases/download/v#{version}/flockbar-#{version}.dmg"
   name "Flockbar"

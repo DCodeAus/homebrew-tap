@@ -4,9 +4,9 @@ Homebrew casks for [DCodeAus](https://github.com/DCodeAus) projects.
 
 ## Flockbar
 
-[Flockbar](https://github.com/DCodeAus/flockbar) keeps an eye on all your AI
-coding agents from the Mac menu bar: who's busy, who's waiting on you, and how
-hard your computer is working.
+[Flockbar](https://dcodeaus.github.io/flockbar/) herds your AI coding agents:
+who's busy, who's waiting on you, and how hard your computer is working, right
+from the Mac menu bar.
 
 ```sh
 brew trust --cask dcodeaus/tap/flockbar

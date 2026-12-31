@@ -1,14 +1,14 @@
-# Flockbar: keep an eye on your flock of AI coding agents, from the menu bar.
+# Flockbar herds your AI coding agents, from the menu bar.
 # Written by scripts/make-cask.sh in github.com/DCodeAus/flockbar for each
 # release; don't edit by hand.
 cask "flockbar" do
-  version "0.1.1"
-  sha256 "29074cbd12cfb0f5616ae5f64f09c3fe6824f51119f4014fed90ae1d1888498e"
+  version "0.2.0"
+  sha256 "579993127d3534b8dc6f85b233593c3f67747da4ccd45ba4708fda6aa939cdc8"
 
   url "https://github.com/DCodeAus/flockbar/releases/download/v#{version}/flockbar-#{version}.dmg"
   name "Flockbar"
-  desc "Menu bar monitor for AI coding agent sessions, CPU/GPU and local models"
-  homepage "https://github.com/DCodeAus/flockbar"
+  desc "Herds your AI coding agents: who's busy and who's waiting on you"
+  homepage "https://dcodeaus.github.io/flockbar/"
 
   depends_on macos: :ventura
 
